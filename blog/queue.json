@@ -1,7 +1,16 @@
 {
   "site": "https://novoline.site",
-  "updated": "2026-12-07",
-  "awaiting": [],
+  "updated": "2026-12-08",
+  "awaiting": [
+    {
+      "slug": "ostekleniye-verandy-saratov-engels",
+      "path": "articles/ostekleniye-verandy-saratov-engels.md",
+      "title": "Остекление веранды в Саратове и Энгельсе: что решить до замера и из чего складывается цена",
+      "description": "Остекление веранды под ключ в Саратове и Энгельсе: что решить до замера, от чего зависит цена от 130 000 ₽ и что зафиксировать в договоре.",
+      "reading_time": "3 мин чтения",
+      "preview_url": "https://novoline.site/blog/preview/891caecef2fa/ostekleniye-verandy-saratov-engels/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
