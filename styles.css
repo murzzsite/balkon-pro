@@ -377,3 +377,15 @@ ul { padding: 0; list-style: none; }
 .cookie a { color: var(--accent); }
 .cookie button { background: var(--accent); color: var(--ink); border: 0; font-weight: 700; padding: 12px 22px; min-height: 44px; }
 @media (max-width: 900px) { .cookie { bottom: 84px; } }
+
+/* Наши работы */
+.works { padding-top: 0; }
+.works__h { margin-bottom: 16px; max-width: 18ch; }
+.works__lead { margin: 0 0 40px; max-width: 46ch; color: var(--muted); font-size: var(--step-body); }
+.works__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap); }
+.work { margin: 0; background: var(--surface); display: flex; flex-direction: column; }
+.work img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; background: var(--g5); }
+.work:nth-child(4) img { object-position: 35% 50%; }
+.work figcaption { padding: 10px 12px 12px; font-size: .9375rem; font-weight: 500; line-height: 1.3; border-top: 3px solid var(--accent); }
+@media (max-width: 900px) { .works__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 420px) { .work figcaption { font-size: .875rem; padding: 8px 10px 10px; } }
