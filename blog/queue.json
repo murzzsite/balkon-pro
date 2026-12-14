@@ -1,15 +1,32 @@
 {
   "site": "https://novoline.site",
-  "updated": "2026-12-13",
-  "awaiting": [],
-  "scheduled": [
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "dogovor-na-ostekleniye-balkona-chto-proverit",
+      "path": "articles/dogovor-na-ostekleniye-balkona-chto-proverit.md",
+      "title": "Договор на остекление балкона: что проверить до подписи",
+      "description": "Что должно быть в договоре на остекление и отделку балкона: состав работ, цена, сроки, приёмка и гарантия. Саратов и Энгельс.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://novoline.site/blog/preview/9ed238b3cfe4/dogovor-na-ostekleniye-balkona-chto-proverit/"
+    },
+    {
+      "slug": "okna-v-kvartiru-iz-chego-skladyvaetsya-tsena",
+      "path": "articles/okna-v-kvartiru-iz-chego-skladyvaetsya-tsena.md",
+      "title": "Сколько стоят новые окна и от чего зависит сумма",
+      "description": "Из чего складывается стоимость окна: размер, створки, стеклопакет, отделка откосов. Что спросить на замере в Саратове и Энгельсе.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://novoline.site/blog/preview/6dc84c0c35b5/okna-v-kvartiru-iz-chego-skladyvaetsya-tsena/"
+    }
+  ],
+  "scheduled": [],
+  "published": [
     {
       "slug": "ostekleniye-verandy-saratov-engels",
       "title": "Остекление веранды в Саратове и Энгельсе: что решить до замера и из чего складывается цена",
+      "url": "https://novoline.site/blog/ostekleniye-verandy-saratov-engels/",
       "date": "2026-12-14"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "balkon-ili-lodzhiya-kak-vybrat-ostekleniye",
       "title": "Остекление балкона или лоджии: чем они отличаются и как выбрать конструкцию",

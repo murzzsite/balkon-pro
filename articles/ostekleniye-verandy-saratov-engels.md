@@ -19,7 +19,7 @@ faq:
     a: "Гарантия на профиль 25 лет, на работу один год."
   - q: "Где вы работаете?"
     a: "В Саратове и Энгельсе."
-status: approved
+status: published
 notified: true
 date: 2026-12-14
 ---
