@@ -1,13 +1,8 @@
 {
   "site": "https://novoline.site",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "dogovor-na-ostekleniye-balkona-chto-proverit",
-      "title": "Договор на остекление балкона: что проверить до подписи",
-      "date": "2026-12-21"
-    },
     {
       "slug": "okna-v-kvartiru-iz-chego-skladyvaetsya-tsena",
       "title": "Сколько стоят новые окна и от чего зависит сумма",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "dogovor-na-ostekleniye-balkona-chto-proverit",
+      "title": "Договор на остекление балкона: что проверить до подписи",
+      "url": "https://novoline.site/blog/dogovor-na-ostekleniye-balkona-chto-proverit/",
+      "date": "2026-12-21"
+    },
     {
       "slug": "ostekleniye-verandy-saratov-engels",
       "title": "Остекление веранды в Саратове и Энгельсе: что решить до замера и из чего складывается цена",
