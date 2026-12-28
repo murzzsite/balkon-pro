@@ -12,7 +12,7 @@ faq:
     a: "Нет, замер бесплатный."
   - q: "Какая гарантия?"
     a: "Гарантия на профиль 25 лет, на работу один год."
-status: approved
+status: published
 notified: true
 date: 2026-12-28
 ---

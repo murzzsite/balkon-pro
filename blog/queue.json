@@ -1,13 +1,8 @@
 {
   "site": "https://novoline.site",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "okna-v-kvartiru-iz-chego-skladyvaetsya-tsena",
-      "title": "Сколько стоят новые окна и от чего зависит сумма",
-      "date": "2026-12-28"
-    },
     {
       "slug": "priyomka-balkona-posle-ostekleniya",
       "title": "Приёмка балкона после остекления и отделки: чек-лист для заказчика",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "okna-v-kvartiru-iz-chego-skladyvaetsya-tsena",
+      "title": "Сколько стоят новые окна и от чего зависит сумма",
+      "url": "https://novoline.site/blog/okna-v-kvartiru-iz-chego-skladyvaetsya-tsena/",
+      "date": "2026-12-28"
+    },
     {
       "slug": "dogovor-na-ostekleniye-balkona-chto-proverit",
       "title": "Договор на остекление балкона: что проверить до подписи",
