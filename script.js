@@ -1,5 +1,27 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/Z4UC4HNQJ2';
 
+// Add the label of the published link, never raw visitor parameters.
+function withChecklistSource(lead) {
+  if (typeof URLSearchParams !== 'function') return lead;
+  const params = new URLSearchParams(location.search);
+  const one = key => params.getAll(key).length === 1 ? params.get(key) : '';
+  if (one('utm_campaign') !== 'start27') return lead;
+  const labels = new Map([
+    ["max_1/channel", "MAX · Энгельс Онлайн"],
+    ["max_2/channel", "MAX · Энгельс Тут"],
+    ["max_3/channel", "MAX · Планы на сегодня · Афиша Саратов"],
+    ["max_4/channel", "MAX · Ремонт по-русски"],
+    ["qr/offline", "QR-код"],
+    ["vk/post", "ВКонтакте"],
+    ["partner/referral", "Партнёр"],
+    ["maps/profile", "Карты"],
+    ["message/reply", "Личное сообщение"],
+    ["checklist/referral", "Памятка без метки площадки"]
+  ]);
+  const channel = labels.get(one('utm_source') + '/' + one('utm_medium'));
+  return channel ? { ...lead, 'Метка источника': channel } : lead;
+}
+
 (() => {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (s, r = document) => r.querySelector(s);
@@ -257,7 +279,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/Z4UC4HNQJ2'
     payload.source = 'balkon-pro';
     btn.disabled = true; label.textContent = 'Отправляем...';
     try {
-      const resp = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+      const resp = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(withChecklistSource(payload)) });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       label.textContent = 'Заявка отправлена, мы перезвоним';
       form.reset();
